@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T00:07:49+00:00",
+ "fetched_at": "2026-12-08T00:33:43+00:00",
  "datasets": {
   "hospital_general": {
    "dataset_id": "xubh-q36u",
@@ -84,8 +84,8 @@
   "complications_deaths": {
    "dataset_id": "ynj2-r877",
    "title": "Complications and Deaths - Hospital",
-   "modified": "2026-10-20",
-   "url": "https://data.cms.gov/provider-data/sites/default/files/resources/6af7c44d77436e5a1caac3ce39a83fe9_1792599556/Complications_and_Deaths-Hospital.csv",
+   "modified": "2026-11-20",
+   "url": "https://data.cms.gov/provider-data/sites/default/files/resources/6af7c44d77436e5a1caac3ce39a83fe9_1795241115/Complications_and_Deaths-Hospital.csv",
    "rows": 95740,
    "columns": [
     "facility_id",
@@ -108,7 +108,7 @@
     "end_date",
     "_cms_modified"
    ],
-   "sha256": "3cacd2a3b81226b70c72274259a907526588ba558eec5e14fb411553babc735a"
+   "sha256": "bef8b0df0727a0760529fd3a0c4d5b32e6f1fe2b1e7953e36b322a33762f35e0"
   },
   "timely_care": {
    "dataset_id": "yv7e-xc69",
